@@ -1,2 +1,94 @@
-# iarisaldy.github.io
-Website Profile For My Github Repository
+# 🌐 M Irfan Arisaldy — Personal Website & Portfolio
+
+[![Website Status](https://img.shields.io/website-up-down-green-repo/https/iarisaldy.github.io.svg?label=iarisaldy.github.io&style=for-the-badge)](https://iarisaldy.github.io)
+[![Role](https://img.shields.io/badge/Role-Senior%20SQA%20%26%20Fullstack%20Dev-blueviolet?style=for-the-badge&logo=codeforces)](https://iarisaldy.github.io)
+[![Tech Stack](https://img.shields.io/badge/Stack-HTML5%20%7C%20CSS3%20%7C%20JS%20(ES6%2B)-00f2fe?style=for-the-badge&logo=javascript)](https://iarisaldy.github.io)
+[![License](https://img.shields.io/badge/License-MIT-green.svg?style=for-the-badge)](LICENSE)
+
+Welcome to the repository for **M Irfan Arisaldy's Official Portfolio & Profile Website**, hosted live on **[iarisaldy.github.io](https://iarisaldy.github.io)**!
+
+---
+
+## 👨‍💻 About M Irfan Arisaldy, S.Kom.
+
+I am a **Senior Software Quality Assurance Engineer & Fullstack Developer** with **4+ years of experience** bridging the gap between enterprise software testing and modern web development.
+
+- 🛠️ **Senior SQA Engineer at PT Amartha Mikro Fintek** — Spearheading AI-assisted automation workflows, Robot Framework test suites, Katalon Studio, API testing (Postman), and mobile/web quality assurance in Agile/Scrum environments.
+- 💻 **Former Web Developer at PT Sinergi Informatika Semen Indonesia (SISI)** — Developed enterprise CRM systems, interactive dashboards, and backend RESTful APIs with Node.js, Next.js, and CodeIgniter.
+- 🚀 **Founder of Yommory Official Store** — Managing a creative retail venture integrated into the personal ecosystem.
+
+---
+
+## ✨ Portfolio Website Features
+
+- 🌐 **Dual Language Support (i18n)**: Seamless real-time switching between **Indonesian 🇮🇩** and **English 🇬🇧**.
+- 🎨 **Modern Dark Glassmorphism UI**: Built with pure CSS tokens, smooth gradient accents, responsive typography, and subtle micro-animations.
+- 📱 **Fully Responsive Layout**: Mobile-first architecture tested across desktop, tablet, and mobile viewports.
+- 🗂️ **Interactive Project Filter**: Easily filter projects by **Fullstack Web & API**, **QA & Automation**, and **AR & Mobile**.
+- 🛍️ **Yommory Store Integration**: Dedicated sub-page for Yommory retail store catalog showcase (`/yommory`).
+- 📄 **Direct CV Download**: One-click download for Bahasa Indonesia and English CVs in PDF format.
+
+---
+
+## 🛠️ Tech Stack & Architecture
+
+- **Structure**: Semantic HTML5 & W3C Validated Markup.
+- **Styling**: Vanilla CSS3 (CSS Variables, Flexbox, Grid Layouts, Glassmorphism backdrop-filters).
+- **Interactivity**: Modern Vanilla JavaScript (ES6+, DOM Manipulation, i18n Translation Engine, Project Filtering).
+- **Icons & Fonts**: Font Awesome 6.4 (Free Solid & Brands), Google Fonts (*Plus Jakarta Sans* & *Fira Code*).
+- **Hosting**: GitHub Pages (`iarisaldy.github.io`).
+
+---
+
+## 📂 Repository Structure
+
+```text
+iarisaldy.github.io/
+├── index.html              # Main portfolio landing page
+├── README.md               # Repository documentation & GitHub profile info
+├── CV_M_Irfan_Arisaldy.pdf # Resume / CV (Bahasa Indonesia)
+├── CV_M_Irfan_Arisaldy_EN.pdf # Resume / CV (English)
+├── css/
+│   └── styles.css          # Core design system, glassmorphism & responsive styles
+├── js/
+│   ├── main.js             # Navigation, theme, filter & interactive logic
+│   └── translations.js     # Internationalization (i18n) dictionary (ID / EN)
+├── assets/
+│   └── img/                # Profile images, icons, and media assets
+└── yommory/
+    └── index.html          # Yommory Official Store showcase page
+```
+
+---
+
+## 🚀 Running Locally
+
+Because this is a pure static website with no heavy build tools required, you can run it directly:
+
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/iarisaldy/iarisaldy.github.io.git
+   cd iarisaldy.github.io
+   ```
+
+2. **Open in browser:**
+   - Double-click `index.html` or open it with your browser.
+   - Alternatively, use VS Code extension **Live Server** or Python HTTP server:
+     ```bash
+     python3 -m http.server 8000
+     ```
+   - Navigate to `http://localhost:8000`.
+
+---
+
+## 📬 Connect with Me
+
+- 💼 **LinkedIn**: [linkedin.com/in/irfan-arisaldy](https://linkedin.com/in/irfan-arisaldy)
+- 🐙 **GitHub**: [github.com/iarisaldy](https://github.com/iarisaldy)
+- ✉️ **Email**: [iarisaldy@gmail.com](mailto:iarisaldy@gmail.com)
+- 💬 **WhatsApp**: [+62 822-6411-7557](https://wa.me/6282264117557)
+- 🛍️ **Store**: [Yommory Store](https://iarisaldy.github.io/yommory/index.html)
+
+---
+
+*© 2026 M Irfan Arisaldy, S.Kom. All rights reserved.*
