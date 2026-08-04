@@ -1,4 +1,4 @@
-# 🌐 M Irfan Arisaldy — Personal Website & Portfolio
+# 🌐 M Irfan Arisaldy — Personal Portfolio & Profile Website
 
 [![Website Status](https://img.shields.io/website-up-down-green-repo/https/iarisaldy.github.io.svg?label=iarisaldy.github.io&style=for-the-badge)](https://iarisaldy.github.io)
 [![Role](https://img.shields.io/badge/Role-Senior%20SQA%20%26%20Fullstack%20Dev-blueviolet?style=for-the-badge&logo=codeforces)](https://iarisaldy.github.io)
@@ -19,6 +19,22 @@ I am a **Senior Software Quality Assurance Engineer & Fullstack Developer** with
 
 ---
 
+## 📌 Featured Repositories & Live Demos
+
+| Project Name | Stack | Description | Links |
+| :--- | :--- | :--- | :--- |
+| **Praktik Dokter Mandiri & EMR Suite** | `Next.js 16`, `Supabase`, `Tailwind` | Electronic Medical Record (EMR) & Clinic Management System | [🌐 Live Demo](https://clinic-management-system-seven-mu.vercel.app/) \| [📂 Repo](https://github.com/iarisaldy/clinic-management-system) |
+| **Al-Amin Tahfidz Web & CMS** | `Next.js 14`, `Prisma`, `PostgreSQL` | Official Web Profile & Admin CMS Portal | [🌐 Live Demo](https://alamin-tahfidz-web.vercel.app) \| [📂 Repo](https://github.com/iarisaldy/alamin-tahfidz-web) |
+| **Pertagas Niaga Web Profile** | `Next.js 15`, `Turborepo`, `Drizzle` | Corporate Web Monorepo & Custom CMS | [🌐 Live Demo](https://pertagas-niaga-web-web.vercel.app) \| [📂 Repo](https://github.com/iarisaldy/pertagas-niaga-web) |
+| **Senior QA Automation Framework** | `Robot Framework`, `Artillery`, `Flask` | Enterprise test automation, load testing & CI/CD pipeline | [📂 Repo](https://github.com/iarisaldy/senior-qa-automation-test) |
+| **CRM Semen Indonesia** | `CodeIgniter`, `JavaScript`, `Oracle` | Logistics PMS & Sales Tracking Enterprise Suite | [📂 Repo](https://github.com/iarisaldy/crm-semen-indonesia) |
+| **IDN Media QA Automation** | `Robot Framework`, `Selenium` | E2E Regression suite for IDN Times, Popbela & Popmama | [📂 Repo](https://github.com/iarisaldy/idn-media-qa-automation) |
+| **Trello Mobile & API Suite** | `Java`, `Appium`, `REST Assured` | Android Mobile Appium & REST API Automation | [📂 Repo](https://github.com/iarisaldy/trello-mobile-automation-suite) |
+| **AR Cafe Menu System** | `Unity3D`, `Vuforia`, `CodeIgniter` | Augmented Reality mobile ordering & Web Admin dashboard | [📂 Repo](https://github.com/iarisaldy/ar-cafe-menu-system) |
+| **Yommory Official Store** | `HTML5`, `CSS3`, `Retail` | Official Retail & Creative Store Showcase | [🛍️ Store Page](https://iarisaldy.github.io/yommory/index.html) |
+
+---
+
 ## ✨ Portfolio Website Features
 
 - 🌐 **Dual Language Support (i18n)**: Seamless real-time switching between **Indonesian 🇮🇩** and **English 🇬🇧**.
@@ -26,7 +42,7 @@ I am a **Senior Software Quality Assurance Engineer & Fullstack Developer** with
 - 📱 **Fully Responsive Layout**: Mobile-first architecture tested across desktop, tablet, and mobile viewports.
 - 🗂️ **Interactive Project Filter**: Easily filter projects by **Fullstack Web & API**, **QA & Automation**, and **AR & Mobile**.
 - 🛍️ **Yommory Store Integration**: Dedicated sub-page for Yommory retail store catalog showcase (`/yommory`).
-- 📄 **Direct CV Download**: One-click download for Bahasa Indonesia and English CVs in PDF format.
+- 📄 **Direct CV Download**: One-click download for Bahasa Indonesia and English CVs in PDF format (`CV_M_Irfan_Arisaldy.pdf` & `CV_M_Irfan_Arisaldy_EN.pdf`).
 
 ---
 
@@ -92,3 +108,4 @@ Because this is a pure static website with no heavy build tools required, you ca
 ---
 
 *© 2026 M Irfan Arisaldy, S.Kom. All rights reserved.*
+
