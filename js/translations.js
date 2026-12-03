@@ -21,8 +21,9 @@ const translations = {
     'hero.greeting': 'Halo, Saya',
     'hero.name': 'M Irfan Arisaldy',
     'hero.description': 'Senior Software Quality Assurance Engineer & Developer dengan pengalaman <strong>4+ tahun</strong>. Memiliki keahlian teknis ganda dalam <strong>AI-Assisted Software Testing & Automation</strong> serta pengembangan web modern menggunakan <strong>Node.js, Next.js, Express, dan REST API</strong>.',
-    'hero.downloadCV': 'Unduh CV (PDF)',
-    'hero.contactBtn': 'Hubungi Saya',
+    'hero.downloadCV': '<i class="fa-solid fa-file-arrow-down"></i> Unduh CV (PDF)',
+    'hero.downloadPortfolio': '<i class="fa-solid fa-book-open"></i> Unduh Portofolio (PDF)',
+    'hero.contactBtn': '<i class="fa-solid fa-paper-plane"></i> Hubungi Saya',
     'hero.stat1.val': '4+',
     'hero.stat1.lbl': 'Tahun Pengalaman',
     'hero.stat2.val': '3+',
@@ -173,6 +174,7 @@ const translations = {
     'contact.wa': 'WhatsApp / Telepon',
     'contact.linkedin': 'LinkedIn',
     'contact.btnCV': '<i class="fa-solid fa-file-pdf"></i> Unduh CV M Irfan Arisaldy (PDF)',
+    'contact.btnPortfolio': '<i class="fa-solid fa-book-open"></i> Unduh Portofolio (PDF)',
     'contact.btnGH': '<i class="fa-brands fa-github"></i> Profil GitHub (iarisaldy)',
 
     // Footer
@@ -218,8 +220,9 @@ const translations = {
     'hero.greeting': "Hello, I'm",
     'hero.name': 'M Irfan Arisaldy',
     'hero.description': 'Senior Software Quality Assurance Engineer & Developer with <strong>4+ years of experience</strong>. Possessing dual technical expertise in <strong>AI-Assisted Software Testing & Automation</strong> as well as modern web development using <strong>Node.js, Next.js, Express, and REST APIs</strong>.',
-    'hero.downloadCV': 'Download CV (PDF)',
-    'hero.contactBtn': 'Contact Me',
+    'hero.downloadCV': '<i class="fa-solid fa-file-arrow-down"></i> Download CV (PDF)',
+    'hero.downloadPortfolio': '<i class="fa-solid fa-book-open"></i> Download Portfolio (PDF)',
+    'hero.contactBtn': '<i class="fa-solid fa-paper-plane"></i> Contact Me',
     'hero.stat1.val': '4+',
     'hero.stat1.lbl': 'Years of Experience',
     'hero.stat2.val': '3+',
@@ -370,6 +373,7 @@ const translations = {
     'contact.wa': 'WhatsApp / Phone',
     'contact.linkedin': 'LinkedIn',
     'contact.btnCV': '<i class="fa-solid fa-file-pdf"></i> Download CV M Irfan Arisaldy (PDF)',
+    'contact.btnPortfolio': '<i class="fa-solid fa-book-open"></i> Download Portfolio (PDF)',
     'contact.btnGH': '<i class="fa-brands fa-github"></i> GitHub Profile (iarisaldy)',
 
     // Footer

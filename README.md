@@ -51,7 +51,7 @@ I am a **Senior Software Quality Assurance Engineer & Fullstack Developer** with
 - 📱 **Fully Responsive Layout**: Mobile-first architecture tested across desktop, tablet, and mobile viewports.
 - 🗂️ **Interactive Project Filter**: Easily filter projects by **Fullstack Web & API**, **QA & Automation**, and **AR & Mobile**.
 - 🛍️ **Yommory Store Integration**: Dedicated sub-page for Yommory retail store catalog showcase (`/yommory`).
-- 📄 **Direct CV Download**: One-click download for Bahasa Indonesia and English CVs in PDF format (`CV_M_Irfan_Arisaldy.pdf` & `CV_M_Irfan_Arisaldy_EN.pdf`).
+- 📄 **Direct CV & Portfolio PDF Download**: One-click download for Bahasa Indonesia and English CVs (`CV_M_Irfan_Arisaldy.pdf` & `CV_M_Irfan_Arisaldy_EN.pdf`) and Technical Portfolio showcases (`Portfolio_M_Irfan_Arisaldy_ID.pdf` & `Portfolio_M_Irfan_Arisaldy_EN.pdf`).
 
 ---
 
@@ -71,8 +71,11 @@ I am a **Senior Software Quality Assurance Engineer & Fullstack Developer** with
 iarisaldy.github.io/
 ├── index.html              # Main portfolio landing page
 ├── README.md               # Repository documentation & GitHub profile info
-├── CV_M_Irfan_Arisaldy.pdf # Resume / CV (Bahasa Indonesia)
-├── CV_M_Irfan_Arisaldy_EN.pdf # Resume / CV (English)
+├── CV_M_Irfan_Arisaldy.pdf         # Resume / CV (Bahasa Indonesia)
+├── CV_M_Irfan_Arisaldy_EN.pdf      # Resume / CV (English)
+├── Portfolio_M_Irfan_Arisaldy.pdf  # Technical Portfolio PDF (Default / ID)
+├── Portfolio_M_Irfan_Arisaldy_ID.pdf # Technical Portfolio PDF (Bahasa Indonesia)
+├── Portfolio_M_Irfan_Arisaldy_EN.pdf # Technical Portfolio PDF (English)
 ├── css/
 │   └── styles.css          # Core design system, glassmorphism & responsive styles
 ├── js/
